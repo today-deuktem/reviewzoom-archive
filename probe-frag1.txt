@@ -1,5 +1,0 @@
-<html lang="ko">
-<body>
-<div>hi</div>
-</body>
-</html>
