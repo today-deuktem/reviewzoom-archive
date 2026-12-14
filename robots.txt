@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://today-deuktem.github.io/reviewzoom-archive/sitemap.xml
